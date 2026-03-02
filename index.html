@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Khoi - Back-end Developer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="navbar-container">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <div class="nav-icon">
+                    <span class="material-symbols-outlined text-xl">terminal</span>
+                </div>
+                <h2 class="font-bold text-lg">Khoi.dev</h2>
+            </div>
+            <div class="nav-links">
+                <a class="nav-link" href="#home">Home</a>
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#experience">Experience</a>
+                <a class="nav-link" href="#projects">Projects</a>
+                <a class="nav-link" href="#contact">Contact</a>
+            </div>
+            <a href="assets/CV.pdf" download="CV.pdf" class="resume-btn">
+                <span class="truncate">Download CV</span>
+                <span class="material-symbols-outlined text-xl ml-1">download</span>
+            </a>
+        </nav>
+    </div>
+
+    <div class="layout-container">
+        <!-- Hero Section -->
+        <section class="section-container" id="home">
+            <div class="hero-grid">
+                <div class="flex flex-col gap-6 hero-text order-2">
+                    <div class="status-badge reveal delay-100">
+                        <div class="pulse-dot"></div>
+                        <span class="text-primary font-bold uppercase text-xs tracking-wider">Available for Internship</span>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <h1 class="hero-title reveal delay-200">
+                            Hi, I'm <span class="text-primary">Khoi</span>.
+                        </h1>
+                        <h2 class="hero-subtitle reveal delay-300">
+                            Building the invisible backbone of modern web applications.
+                        </h2>
+                    </div>
+                    <p class="hero-desc reveal delay-400">
+                        A passionate Back-end Developer Intern from <span class="font-bold text-white">HUTECH University</span>, specializing in scalable Node.js architectures, robust API design, and database optimization.
+                    </p>
+                    <div class="hero-buttons reveal delay-500">
+                        <a class="btn-primary" href="#projects">View Projects</a>
+                        <a class="btn-secondary" href="#contact">Contact Me</a>
+                    </div>
+                    <div class="hero-stats reveal delay-500">
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-bold">3+</span>
+                            <span class="text-xs text-white-50 uppercase tracking-wider">Years Studying</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-bold">10+</span>
+                            <span class="text-xs text-white-50 uppercase tracking-wider">Projects Built</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-bold">100%</span>
+                            <span class="text-xs text-white-50 uppercase tracking-wider">Commitment</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center relative hero-visual order-1">
+                    <div class="hero-visual-glow reveal"></div>
+                    <div class="code-card group reveal delay-300">
+                        <div class="code-header">
+                            <div class="window-dots">
+                                <div class="dot dot-red"></div>
+                                <div class="dot dot-yellow"></div>
+                                <div class="dot dot-green"></div>
+                            </div>
+                            <span class="text-xs font-mono text-white-40">server.js</span>
+                        </div>
+                        <div class="code-content">
+                            <p><span class="syntax-keyword">const</span> <span class="syntax-var">express</span> = <span class="syntax-func">require</span>('<span class="syntax-str">express</span>');</p>
+                            <p><span class="syntax-keyword">const</span> <span class="syntax-var">app</span> = <span class="syntax-func">express</span>();</p>
+                            <p class="mb-4"><span class="syntax-keyword">const</span> <span class="syntax-var">port</span> = <span class="syntax-num">3000</span>;</p>
+                            <p><span class="syntax-comment">// Initialize server</span></p>
+                            <p><span class="syntax-var">app</span>.<span class="syntax-func">get</span>('/', (<span class="syntax-param">req</span>, <span class="syntax-param">res</span>) => {</p>
+                            <p class="pl-4"><span class="syntax-param">res</span>.<span class="syntax-func">json</span>({</p>
+                            <p class="pl-8"><span class="syntax-param">message</span>: "<span class="syntax-str">Hello from Khoi!</span>",</p>
+                            <p class="pl-8"><span class="syntax-param">status</span>: "<span class="syntax-str">Ready to work</span>",</p>
+                            <p class="pl-8"><span class="syntax-param">skills</span>: ["<span class="syntax-str">Node</span>", "<span class="syntax-str">Express</span>", "<span class="syntax-str">Mongo</span>"]</p>
+                            <p class="pl-4">});</p>
+                            <p>});</p>
+                            <p class="mt-4"><span class="syntax-var">app</span>.<span class="syntax-func">listen</span>(<span class="syntax-var">port</span>, () => {</p>
+                            <p class="pl-4"><span class="syntax-var">console</span>.<span class="syntax-func">log</span>(`<span class="syntax-str">Server running at http://localhost:${port}</span>`);</p>
+                            <p>});</p>
+                            <div class="cursor-blink"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="bg-section-dark w-full" id="about">
+            <div class="bg-radial-pattern"></div>
+            <div class="section-container relative z-10 mx-auto">
+                <div class="about-grid">
+                    <div class="flex flex-col gap-6 flex-1 reveal">
+                        <div class="section-label">
+                            <div class="label-line"></div>
+                            <span class="label-text">About Me</span>
+                        </div>
+                        <h2 class="section-title">Backend Specialist in the Making</h2>
+                        <p class="text-white-70 text-lg leading-relaxed">
+                            I focus on building efficient server-side logic and managing database interactions. Currently honing my skills at <span class="font-medium text-white">HUTECH University</span>, I am eager to apply my academic knowledge to real-world challenges.
+                        </p>
+                        <p class="text-white-70 text-lg leading-relaxed">
+                            My goal is to write clean, maintainable code and design APIs that developers love to consume.
+                        </p>
+                        <div class="mt-4">
+                            <h3 class="font-bold mb-4">Core Competencies</h3>
+                            <div class="grid-cols-skills">
+                                <div class="skill-tag reveal delay-100"><span class="material-symbols-outlined text-sm text-primary">javascript</span> Javascript</div>
+                                <div class="skill-tag reveal delay-200"><span class="material-symbols-outlined text-sm text-primary">dns</span> Node.js</div>
+                                <div class="skill-tag reveal delay-300"><span class="material-symbols-outlined text-sm text-primary">database</span> MongoDB</div>
+                                <div class="skill-tag reveal delay-100"><span class="material-symbols-outlined text-sm text-primary">storage</span> SQL</div>
+                                <div class="skill-tag reveal delay-200"><span class="material-symbols-outlined text-sm text-primary">api</span> REST API</div>
+                                <div class="skill-tag reveal delay-300"><span class="material-symbols-outlined text-sm text-primary">cloud</span> Git</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex-1 grid-cols-features">
+                        <div class="feature-card reveal delay-100">
+                            <div class="nav-icon"><span class="material-symbols-outlined">settings_ethernet</span></div>
+                            <div>
+                                <h3 class="font-bold text-lg">API Development</h3>
+                                <p class="text-white-60 text-sm mt-2">Designing endpoints for frontend consumption with proper authentication and error handling.</p>
+                            </div>
+                        </div>
+                        <div class="feature-card mt-8 reveal delay-200">
+                            <div class="nav-icon"><span class="material-symbols-outlined">schema</span></div>
+                            <div>
+                                <h3 class="font-bold text-lg">Database Schema</h3>
+                                <p class="text-white-60 text-sm mt-2">Modeling data relationships efficiently using Mongoose ODM and SQL migrations.</p>
+                            </div>
+                        </div>
+                        <div class="feature-card reveal delay-300">
+                            <div class="nav-icon"><span class="material-symbols-outlined">speed</span></div>
+                            <div>
+                                <h3 class="font-bold text-lg">Performance</h3>
+                                <p class="text-white-60 text-sm mt-2">Implementing caching strategies and optimizing query performance for speed.</p>
+                            </div>
+                        </div>
+                        <div class="feature-card mt-8 reveal delay-400">
+                            <div class="nav-icon"><span class="material-symbols-outlined">security</span></div>
+                            <div>
+                                <h3 class="font-bold text-lg">Security</h3>
+                                <p class="text-white-60 text-sm mt-2">Implementing JWT auth, input validation, and secure headers best practices.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section-container" id="experience">
+            <div class="bg-radial-pattern"></div>
+            <div class="section-header">
+                <div class="section-label">
+                    <div class="label-line"></div>
+                    <span class="label-text">Career</span>
+                </div>
+                <h2 class="section-title">Experience</h2>
+            </div>
+            
+            <div class="timeline-container">
+                <!-- Item 1 -->
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="experience-card">
+                        <div class="flex flex-col gap-1 exp-header">
+                            <h3 class="font-bold text-xl">Back-end Intern</h3>
+                            <p class="font-medium text-primary">TechStart Solutions</p>
+                            <div class="flex items-center gap-2 mt-2">
+                                <span class="material-symbols-outlined text-sm text-white-40">calendar_month</span>
+                                <span class="text-sm font-mono text-white-40">Jun 2023 - Present</span>
+                            </div>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="material-symbols-outlined text-sm text-white-40">location_on</span>
+                                <span class="text-sm text-white-40">Ho Chi Minh City</span>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-white-70 leading-relaxed mb-6">
+                                Contributing to the development of high-scale web applications. Working closely with senior engineers to implement core backend features and optimize system performance.
+                            </p>
+                            <ul class="flex flex-col gap-3">
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-sm text-primary icon-align">check_circle</span>
+                                    <span class="text-white-80 text-sm">Developed and maintained RESTful APIs using Node.js and Express for a user management system serving 10,000+ users.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-sm text-primary icon-align">check_circle</span>
+                                    <span class="text-white-80 text-sm">Optimized MongoDB database queries, reducing average response time by 35% through proper indexing strategies.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-sm text-primary icon-align">check_circle</span>
+                                    <span class="text-white-80 text-sm">Collaborated with the frontend team to integrate APIs and resolve cross-origin resource sharing (CORS) issues.</span>
+                                </li>
+                            </ul>
+                            <div class="mt-6 flex flex-wrap gap-2">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">GitLab</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="timeline-item reveal delay-200">
+                    <div class="timeline-dot secondary"></div>
+                    <div class="experience-card">
+                        <div class="flex flex-col gap-1 exp-header">
+                            <h3 class="font-bold text-xl">Freelance Developer</h3>
+                            <p class="font-medium text-primary">Self-Employed</p>
+                            <div class="flex items-center gap-2 mt-2">
+                                <span class="material-symbols-outlined text-sm text-white-40">calendar_month</span>
+                                <span class="text-sm font-mono text-white-40">Jan 2022 - May 2023</span>
+                            </div>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="material-symbols-outlined text-sm text-white-40">public</span>
+                                <span class="text-sm text-white-40">Remote</span>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <p class="text-white-70 leading-relaxed mb-6">
+                                Provided backend development services for small businesses and startups. Managed full project lifecycle from requirement gathering to deployment.
+                            </p>
+                            <ul class="flex flex-col gap-3">
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-sm text-primary icon-align">check_circle</span>
+                                    <span class="text-white-80 text-sm">Built a custom inventory management system for a local retail store using MySQL and Express.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-sm text-primary icon-align">check_circle</span>
+                                    <span class="text-white-80 text-sm">Implemented secure payment processing using Stripe API, handling over $5k in monthly transactions.</span>
+                                </li>
+                            </ul>
+                            <div class="mt-6 flex flex-wrap gap-2">
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Stripe API</span>
+                                <span class="tech-tag">DigitalOcean</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section-container" id="projects">
+            <div class="section-header">
+                <div class="section-label">
+                    <div class="label-line"></div>
+                    <span class="label-text">Portfolio</span>
+                </div>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal delay-100">
+                    <div class="project-visual">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="mockup-code-window">
+                                <div class="flex gap-2 mb-2"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div></div>
+                                <span class="text-primary">GET</span> /api/v1/movies/stream/83294<br/>
+                                <span class="text-yellow">Header:</span> Authorization: Bearer eyJhb...<br/>
+                                <span class="text-blue">Response:</span> 200 OK<br/>
+                                {<br/>
+                                &nbsp;&nbsp;"url": "cdn.khoi.dev/hls/manifest.m3u8",<br/>
+                                &nbsp;&nbsp;"quality": ["1080p", "720p"],<br/>
+                                &nbsp;&nbsp;"drm": false<br/>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-bold text-2xl">Movie Streaming App</h3>
+                            <div class="flex gap-2">
+                                <a class="btn-icon" href="#"><span class="material-symbols-outlined text-lg">code</span></a>
+                                <a class="btn-icon" href="#"><span class="material-symbols-outlined text-lg">open_in_new</span></a>
+                            </div>
+                        </div>
+                        <p class="text-white-70 text-sm leading-relaxed">
+                            A high-performance backend for a movie streaming service. Features include chunked video streaming, JWT authentication, and user watch history tracking.
+                        </p>
+                        <div class="mt-auto pt-4 flex flex-wrap gap-2">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Redis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal delay-200">
+                    <div class="project-visual">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="mockup-window">
+                                <div class="mockup-bar"></div>
+                                <div class="mockup-row">
+                                    <div class="mockup-col-3"></div>
+                                    <div class="mockup-col-3"></div>
+                                    <div class="mockup-col-3"></div>
+                                </div>
+                                <div class="mockup-terminal">
+                                    [SQL Query Result Table]
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-bold text-2xl">E-commerce API</h3>
+                            <div class="flex gap-2">
+                                <a class="btn-icon" href="#"><span class="material-symbols-outlined text-lg">code</span></a>
+                            </div>
+                        </div>
+                        <p class="text-white-70 text-sm leading-relaxed">
+                            RESTful API for an online store. Handles product inventory, shopping cart logic, order processing, and payment gateway integration (Stripe).
+                        </p>
+                        <div class="mt-auto pt-4 flex flex-wrap gap-2">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Sequelize</span>
+                            <span class="tech-tag">Stripe API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal delay-300">
+                    <div class="project-visual">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="mockup-circle">
+                                <span class="material-symbols-outlined mockup-icon">hub</span>
+                                <div class="mockup-dot"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-bold text-2xl">Real-time Chat Service</h3>
+                            <div class="flex gap-2">
+                                <a class="btn-icon" href="#"><span class="material-symbols-outlined text-lg">code</span></a>
+                            </div>
+                        </div>
+                        <p class="text-white-70 text-sm leading-relaxed">
+                            A websocket-based chat server allowing instant messaging between users. Supports private rooms and persistent message history.
+                        </p>
+                        <div class="mt-auto pt-4 flex flex-wrap gap-2">
+                            <span class="tech-tag">Socket.io</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card reveal delay-400">
+                    <div class="project-visual">
+                        <div class="absolute inset-0 flex items-center justify-center p-8">
+                            <div class="mockup-grid">
+                                <div class="mockup-item h-full"></div>
+                                <div class="mockup-item h-66"></div>
+                                <div class="mockup-item h-50"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="flex items-center justify-between">
+                            <h3 class="font-bold text-2xl">Task Manager API</h3>
+                            <div class="flex gap-2">
+                                <a class="btn-icon" href="#"><span class="material-symbols-outlined text-lg">code</span></a>
+                            </div>
+                        </div>
+                        <p class="text-white-70 text-sm leading-relaxed">
+                            Backend for a Kanban-style task management tool. CRUD operations for tasks, user roles (Admin/User), and drag-and-drop state persistence.
+                        </p>
+                        <div class="mt-auto pt-4 flex flex-wrap gap-2">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Mongoose</span>
+                            <span class="tech-tag">JWT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section-container" id="contact">
+            <div class="contact-card reveal">
+                 <div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full blur-[64px] -translate-y-1/2 translate-x-1/2 opacity-5"></div>
+                 <div class="contact-grid relative z-10">
+                    <div class="flex flex-col gap-6">
+                        <h2 class="section-title">Let's work together.</h2>
+                        <p class="text-white-70">
+                            I'm currently looking for internship opportunities. If you have a backend challenge or need a dedicated developer, drop me a message.
+                        </p>
+                        <div class="flex flex-col gap-4 mt-4">
+                            <a class="contact-link" href="mailto:khoi@example.com">
+                                <div class="icon-box"><span class="material-symbols-outlined">mail</span></div>
+                                <span class="font-medium">khoi@example.com</span>
+                            </a>
+                            <a class="contact-link" href="#">
+                                <div class="icon-box"><span class="material-symbols-outlined">call</span></div>
+                                <span class="font-medium">+84 123 456 789</span>
+                            </a>
+                            <a class="contact-link" href="#">
+                                <div class="icon-box"><span class="material-symbols-outlined">folder_shared</span></div>
+                                <span class="font-medium">Download Resume</span>
+                            </a>
+                        </div>
+                        <div class="flex gap-4 mt-8">
+                            <a class="social-icon" href="#"><span class="material-symbols-outlined">code</span></a>
+                            <a class="social-icon" href="#"><span class="material-symbols-outlined">work</span></a>
+                        </div>
+                    </div>
+                    
+                    <form class="flex flex-col gap-4">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Name</label>
+                            <input class="form-input" id="name" placeholder="Your name" type="text" />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input class="form-input" id="email" placeholder="your@email.com" type="email" />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea class="form-input resize-y" id="message" placeholder="Tell me about your project..." rows="4"></textarea>
+                        </div>
+                        <button class="btn-primary btn-submit" type="submit">
+                            Send Message
+                        </button>
+                    </form>
+                 </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="section-container footer-container">
+            <div class="footer-content">
+                <p class="text-white-40 text-sm">© 2024 Khoi. All rights reserved.</p>
+                <p class="text-white-40 text-sm">Built with Passion & Pure CSS</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
